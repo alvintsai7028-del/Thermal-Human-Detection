@@ -19,7 +19,6 @@ During deployment, the detector frequently encountered several challenging failu
 These observations highlighted that conventional validation metrics alone were insufficient for evaluating real-world deployment performance.
 
 ## My Contributions
-- Developed an automated hard example mining (HEM) pipeline for continuous dataset refinement
 - Built an OpenCV-based offline augmentation framework for synthetic thermal occlusion generation
 - Optimized Albumentations and YOLO augmentation strategies for AGC robustness
 - Designed an automated two-stage training workflow for stable feature convergence
@@ -27,18 +26,6 @@ These observations highlighted that conventional validation metrics alone were i
 - Constructed dedicated edge-case stress-testing datasets
 
 ## Engineering Approach
-The optimization pipeline consisted of four complementary components:
-
-- Hard Example Mining
-- Offline Data Augmentation
-- Online Data Augmentation
-- Automated Two-Stage Training
-
-### Hard Example Mining
-Developed an automated pipeline to continuously collect hard negative samples from real deployment scenarios.
-
-Thermal images containing only hot objects (e.g., monitors, water dispensers, fluorescent lamps) were incorporated into the training dataset, enabling the detector to distinguish human thermal patterns from high-temperature background objects.
-
 ### Offline Data Augmentation
 Developed an OpenCV-based offline augmentation pipeline to synthesize challenging occlusion scenarios.
 
